@@ -84,3 +84,33 @@ h1{
 
     font-size: 5rem;
 }
+
+@media (max-width: 768px) {
+  .center {
+    width: min(92%, 600px);
+    min-height: 45dvh;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    gap: 1.25rem;
+    padding: 2rem 1.5rem;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 8vw, 3.5rem);
+    line-height: 1.15;
+    margin: 0;
+  }
+
+  p {
+    font-size: clamp(1.35rem, 5vw, 1.85rem);
+    line-height: 1.45;
+    margin: 0;
+    max-width: 35ch;
+  }
+}
