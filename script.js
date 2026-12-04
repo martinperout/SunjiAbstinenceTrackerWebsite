@@ -1,6 +1,6 @@
-  const used_last = new Date("2026-12-04T08:20:00");
+const used_last = new Date("2026-12-04T08:20:00"); // NEED TO BE UPDATED MANUALY
 
-  function print_date() {
+function print_date() {
     const now = new Date();
     const diff = now - used_last;
 
@@ -8,10 +8,11 @@
 
 
     if (diff < 0) {
-      clock_element.textContent = "Target date is in the future";
-      return;
+        clock_element.textContent = "Target date is in the future";
+        return;
     }
 
+    // Get Time To Display
     const seconds = Math.floor((diff / 1000) % 60);
     const minutes = Math.floor((diff / 1000 / 60) % 60);
     const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
@@ -20,8 +21,9 @@
     const pad = (num) => String(num).padStart(2, "0");
 
     clock_element.textContent = `${days}:${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
-  }
+}
 
-  print_date();
+print_date();
 
-  setInterval(print_date, 1000);
+//   Update loop
+setInterval(print_date, 1000);
