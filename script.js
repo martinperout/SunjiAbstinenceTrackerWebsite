@@ -20,7 +20,14 @@ function print_date() {
 
     const pad = (num) => String(num).padStart(2, "0");
 
-    clock_element.textContent = `${days}:${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+    if (hours == 0){
+        clock_element.textContent = `${pad(minutes)}:${pad(seconds)}`;
+    } else if (days == 0){
+        clock_element.textContent = `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+    } else {
+        clock_element.textContent = `${days}:${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
+    }
+
 }
 
 print_date();
