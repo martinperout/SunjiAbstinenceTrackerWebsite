@@ -1,4 +1,4 @@
-const used_last = new Date("2026-12-11T21:52:00"); // NEED TO BE UPDATED MANUALY
+const used_last = new Date("2026-12-18T17:30:00"); // NEED TO BE UPDATED MANUALY
 
 function print_date() {
     const now = new Date();
